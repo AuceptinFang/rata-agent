@@ -1,0 +1,27 @@
+[package]
+name = "rata-agent"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+unicode-width = "0.2.2"
+llm-toolkit = { path = "llm-toolkit/crates/llm-toolkit", default-features = false, features = ["essential"] }
+# log  
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+# error 
+anyhow = "1.0.0"
+# web
+reqwest = { version = "0.12.28", features = ["json"] }
+url = "2"
+# ui 
+ratatui = "0.30.0"
+textwrap = "0.16"
+color-eyre = "0.6.3"
+crossterm = "0.29.0"
+# lua
+mlua = { version = "0.9", features = ["lua54", "vendored"] }
+# async 
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "signal"] }
